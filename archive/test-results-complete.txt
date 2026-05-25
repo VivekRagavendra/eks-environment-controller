@@ -1,0 +1,25 @@
+╔════════════════════════════════════════════════════════════════╗
+║  Individual Application Testing                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+Region: us-east-1
+Cluster: YOUR_EKS_CLUSTER_NAME
+Table: YOUR_DYNAMODB_TABLE
+
+Fetching all applications from DynamoDB...
+Found       15 applications
+
+
+═══════════════════════════════════════════════════════════════
+Application 1 of       15
+═══════════════════════════════════════════════════════════════
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[0;34mTesting Application: ai360.dev.your-company.internal[0m
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[1;33m▶ TEST 1: DynamoDB Registry Check[0m
+────────────────────────────────────────────────────────────────
+   Status in DynamoDB: UP
+   Last health check: Sat Nov 22 00:32:06 IST 2025
+[0;32m✅ Valid status in DynamoDB: UP[0m
